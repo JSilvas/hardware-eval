@@ -1,0 +1,27 @@
+[project]
+name = "hardware-eval"
+version = "0.1.0"
+description = "Hardware-aware performance evaluation and LLM execution simulator for edge devices"
+readme = "README.md"
+authors = [
+    { name = "Jay Silvas", email = "jaywsilvas@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.4.6",
+    "rich>=15.0.0",
+    "typer>=0.25.1",
+    "whichllm>=0.1.0",
+]
+
+[project.scripts]
+hardware-eval = "hardware_eval.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]
